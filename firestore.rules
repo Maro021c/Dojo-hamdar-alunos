@@ -1,0 +1,31 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /students/{studentId} {
+      allow read, update, delete: if false;
+      allow create: if
+        request.resource.data.keys().hasOnly([
+          'name', 'birthDate', 'phone', 'email', 'guardian',
+          'modality', 'venue', 'notes', 'consent', 'status', 'createdAt'
+        ]) &&
+        request.resource.data.name is string &&
+        request.resource.data.name.size() >= 2 &&
+        request.resource.data.name.size() <= 120 &&
+        request.resource.data.birthDate is string &&
+        request.resource.data.phone is string &&
+        request.resource.data.phone.size() >= 8 &&
+        request.resource.data.phone.size() <= 30 &&
+        request.resource.data.email is string &&
+        request.resource.data.email.size() <= 180 &&
+        request.resource.data.guardian is string &&
+        request.resource.data.guardian.size() <= 120 &&
+        request.resource.data.modality is string &&
+        request.resource.data.venue is string &&
+        request.resource.data.notes is string &&
+        request.resource.data.notes.size() <= 1000 &&
+        request.resource.data.consent == true &&
+        request.resource.data.status == 'new';
+    }
+  }
+}

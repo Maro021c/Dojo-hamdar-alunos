@@ -1,76 +1,293 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
+<html lang="pt-BR"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dojo Hamdar — disciplina, respeito e evolução nas artes marciais.">
-  <title>Dojo Hamdar | Artes Marciais</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#11100e">
+  <meta name="description" content="Dojo Hamdar: Taekwondo, Hapkido e projetos sociais em Rio Branco do Sul e Itaperuçu, Paraná.">
+  <title>Dojo Hamdar | Disciplina que transforma</title>
+  <style>
+    :root{--ink:#11100e;--panel:#191815;--panel2:#201e19;--gold:#d7ad59;--gold2:#f0d18d;--paper:#f7f3eb;--muted:#b9b4a9;--line:rgba(240,209,141,.22);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{color:var(--gold2);font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.topline{height:4px;background:linear-gradient(90deg,#8d6329,var(--gold2),#8d6329)}
+    header{position:sticky;top:0;z-index:10;background:rgba(17,16,14,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.09em}.crest{width:48px;height:48px;display:block;object-fit:contain;border-radius:50%;background:#080807;border:1px solid rgba(215,173,89,.55)}.brand small{display:block;color:#a9a397;font-size:.62rem;letter-spacing:.22em}.links{display:flex;align-items:center;gap:28px;font-size:.88rem;color:#d7d2c8}.links a:hover{color:var(--gold2)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:#17130c;font-weight:850;padding:13px 19px;border-radius:3px;transition:.2s}.nav-cta:hover,.button:hover{background:var(--gold2);transform:translateY(-1px)}.menu-btn{display:none;border:1px solid var(--line);background:transparent;color:white;border-radius:3px;padding:8px 11px}
+    .hero{position:relative;overflow:hidden;min-height:640px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 48%,rgba(176,127,48,.19),transparent 36%),linear-gradient(110deg,#11100e 0%,#11100e 49%,#1b1812 100%)}.hero:after{content:"";position:absolute;inset:0 0 0 53%;opacity:.22;background:repeating-linear-gradient(135deg,transparent 0 28px,rgba(215,173,89,.18) 29px 30px);mask-image:linear-gradient(90deg,transparent,#000)}.hero-inner{position:relative;z-index:1;padding:90px 0;max-width:740px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3.1rem,7vw,6rem);line-height:.98;letter-spacing:-.045em;margin:22px 0}.hero h1 span{color:var(--gold2);font-style:italic}.hero p{max-width:570px;color:#c8c2b7;font-size:1.12rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.button.secondary{background:transparent;color:var(--paper);border:1px solid rgba(255,255,255,.3)}.button.secondary:hover{border-color:var(--gold2);color:var(--gold2);background:transparent}.hero-note{display:flex;gap:28px;margin-top:55px;color:#b9b4a9;font-size:.82rem}.hero-note strong{display:block;color:var(--gold2);font:700 1.18rem Georgia,serif}.seal{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:min(34vw,410px);z-index:1;filter:drop-shadow(0 12px 32px rgba(0,0,0,.55))}.seal-inner{width:100%;display:grid;place-items:center}.seal-inner img{display:block;width:100%;height:auto;object-fit:contain;border-radius:50%;mix-blend-mode:screen}
+    section{padding:100px 0}.section-head{max-width:710px;margin-bottom:42px}.section-head h2{font:700 clamp(2.25rem,4vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:12px 0 16px}.section-head p{color:var(--muted);font-size:1.02rem}.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}.intro-copy p{color:#c9c4b9}.quote{border-left:2px solid var(--gold);padding:10px 0 10px 22px;font:italic 1.35rem/1.45 Georgia,serif;color:var(--gold2);margin:30px 0}.values{display:grid;grid-template-columns:1fr 1fr;gap:12px}.value{padding:22px;background:var(--panel);border:1px solid rgba(255,255,255,.06);min-height:150px}.value b{display:block;color:var(--gold2);font:700 1.15rem Georgia,serif;margin:10px 0}.value span{color:var(--muted);font-size:.88rem}.value i{font-style:normal;color:var(--gold);font-size:1.15rem}
+    .dark-section{background:#151411;border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{position:relative;min-height:290px;padding:30px 28px;background:linear-gradient(150deg,#24211b,#191815 72%);border:1px solid rgba(215,173,89,.18);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.card:after{content:"";position:absolute;width:175px;height:175px;border:1px solid rgba(215,173,89,.13);border-radius:50%;right:-78px;top:-80px;box-shadow:0 0 0 14px rgba(215,173,89,.025),0 0 0 28px rgba(215,173,89,.02)}.card .num{font:italic 2.4rem Georgia,serif;color:var(--gold)}.card h3{font:700 1.7rem Georgia,serif;margin:14px 0 8px}.card p{color:var(--muted);font-size:.93rem;margin:0;max-width:300px}.tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.15em;color:var(--gold2);font-weight:800}
+    .impact{display:grid;grid-template-columns:.86fr 1.14fr;gap:54px;align-items:center}.impact-panel{padding:36px;background:linear-gradient(145deg,#282116,#181713);border:1px solid var(--line)}.impact-number{color:var(--gold2);font:700 clamp(4rem,8vw,7rem)/.9 Georgia,serif;letter-spacing:-.07em}.impact-panel h3{font:700 1.55rem Georgia,serif;margin:22px 0 10px}.impact-panel p,.impact-copy p{color:var(--muted)}.impact-copy h2{font:700 clamp(2.2rem,4vw,3.3rem)/1.08 Georgia,serif;margin:14px 0 20px}.impact-copy .button{margin-top:18px}.places{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.place{border:1px solid var(--line);padding:10px 14px;color:var(--gold2);font-size:.86rem}
+    .cta{padding:82px 0;background:linear-gradient(100deg,#261e10,#171510 75%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cta-row{display:flex;align-items:center;justify-content:space-between;gap:35px}.cta h2{font:700 clamp(2rem,4vw,3.25rem)/1.08 Georgia,serif;margin:12px 0}.cta p{color:var(--muted);max-width:560px}.cta-actions{display:flex;flex-direction:column;gap:12px;min-width:220px}.cta-actions .button{width:100%}
+    .masters{background:#151411;border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04)}.master-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.master-card{background:linear-gradient(145deg,#262219,#1a1915 78%);border:1px solid var(--line);overflow:hidden}.master-photo{height:370px;position:relative;display:flex;justify-content:center;align-items:flex-end;overflow:hidden;background:radial-gradient(ellipse at 50% 66%,rgba(215,173,89,.17),transparent 57%)}.master-photo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 18px rgba(0,0,0,.38))}.master-info{padding:22px 27px 26px;border-top:1px solid rgba(215,173,89,.16)}.master-info .tag{display:block;margin-bottom:9px}.master-info h3{font:700 clamp(1.35rem,2.6vw,1.9rem) Georgia,serif;margin:0;color:var(--paper)}
+    .athlete-gallery{margin-top:76px}.athlete-gallery-head{margin-bottom:26px}.athlete-gallery-head h3{font:700 clamp(1.8rem,3vw,2.5rem)/1.1 Georgia,serif;margin:10px 0}.athlete-gallery-head p{color:var(--muted);margin:0}.athlete-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.athlete-card{margin:0;background:#171613;border:1px solid var(--line);overflow:hidden}.athlete-card a{display:block;background:#0b0b0a}.athlete-card img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;transition:transform .25s}.athlete-card a:hover img{transform:scale(1.025)}.athlete-card figcaption{padding:13px 14px;color:var(--gold2);font-weight:800;font-size:.9rem;letter-spacing:.02em}
+    .gallery-section{background:#11100e;border-top:1px solid var(--line)}.gallery-head{max-width:720px;margin-bottom:32px}.gallery-head h2{font:700 clamp(2.25rem,4vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:12px 0 16px}.gallery-head p{color:var(--muted)}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery-thumb{display:block;width:100%;padding:0;border:1px solid var(--line);background:#080807;cursor:pointer;overflow:hidden}.gallery-thumb img{display:block;width:100%;height:260px;object-fit:contain;transition:transform .25s}.gallery-thumb:hover img,.gallery-thumb:focus-visible img{transform:scale(1.035)}.gallery-thumb:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}.gallery-viewer{position:fixed;inset:0;width:min(94vw,1200px);height:min(92vh,900px);max-width:none;max-height:none;padding:56px 24px 24px;border:1px solid var(--line);background:#11100e;color:var(--paper);place-items:center}.gallery-viewer[open]{display:grid}.gallery-viewer::backdrop{background:rgba(0,0,0,.9);backdrop-filter:blur(5px)}.gallery-viewer img{display:block;max-width:100%;max-height:100%;object-fit:contain}.gallery-close{position:absolute;right:14px;top:12px;border:1px solid var(--line);background:#211e18;color:var(--paper);padding:8px 14px;cursor:pointer}.gallery-close:hover{border-color:var(--gold2);color:var(--gold2)}
+    .card.has-mark h3,.card.has-mark p{max-width:calc(100% - 92px)}.card-mark{position:absolute;top:18px;right:18px;width:90px;height:90px;object-fit:contain;border-radius:50%;z-index:1;mix-blend-mode:screen;filter:drop-shadow(0 5px 12px rgba(0,0,0,.4))}
+    footer{padding:32px 0;color:#9e998e;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:var(--gold2);letter-spacing:.08em}.foot a{color:#d5cdbd}
+    @media(max-width:850px){.seal{right:4%;width:29vw;opacity:.62}.hero-inner{max-width:650px}.intro-grid,.impact{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:1fr 1fr}.master-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.athlete-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cta-row{align-items:flex-start;flex-direction:column}.cta-actions{flex-direction:row;width:100%}.cta-actions .button{width:auto}}
+    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:66px}.links{display:none;position:absolute;left:0;right:0;top:66px;padding:18px 24px 22px;background:#171613;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.links.open{display:flex}.nav-cta{margin-left:auto;margin-right:10px;padding:10px 12px;font-size:.78rem}.menu-btn{display:block}.hero{min-height:650px}.hero-inner{padding:78px 0 125px}.hero h1{font-size:clamp(3.25rem,15vw,5rem)}.hero p{font-size:1rem;max-width:450px}.seal{width:130px;right:18px;top:auto;bottom:25px;transform:none;opacity:.55}.seal-mark{font-size:2.4rem}.seal-word{font-size:.47rem}section{padding:76px 0}.hero-note{gap:17px;margin-top:38px}.hero-note strong{font-size:1rem}.hero-note span{font-size:.72rem}.values{gap:9px}.value{padding:16px;min-height:145px}.cards,.master-grid{grid-template-columns:1fr}.athlete-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.athlete-card figcaption{padding:11px 10px;font-size:.8rem}.gallery-grid{grid-template-columns:1fr}.gallery-thumb img{height:250px}.gallery-viewer{width:100vw;height:100vh;padding:56px 12px 12px;border:0}.card{min-height:245px}.master-photo{height:330px}.impact-panel{padding:28px}.cta-actions{flex-direction:column}.cta-actions .button{width:100%}.foot{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  .training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.training-card{padding:28px;background:var(--panel);border:1px solid var(--line)}.training-card h3{font:700 1.6rem Georgia,serif;color:var(--gold2);margin:10px 0 14px}.training-card p,.training-card li{color:var(--muted)}.training-card ul{margin:0;padding-left:20px}.training-card li+li{margin-top:9px}#horarios,#onde-treinar{scroll-margin-top:90px}.links{gap:16px;font-size:.8rem}@media(min-width:621px) and (max-width:1100px){.nav{height:auto;min-height:76px;flex-wrap:wrap;padding:14px 0;gap:14px}.links{order:3;width:100%;flex-wrap:wrap}}@media(max-width:620px){.training-grid{grid-template-columns:1fr}.training-card{padding:22px}.links{gap:17px;font-size:.88rem}}
+  .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.product-card{min-width:0;border:1px solid var(--line);background:var(--panel);overflow:hidden}.product-pair{display:grid;grid-template-columns:1fr 1fr}.product-photo{border:0}.product-photo img{height:auto;width:100%;aspect-ratio:1/1;object-fit:contain}.product-pair img{aspect-ratio:3/4}.product-info{padding:24px}.product-info h3{font:700 1.5rem Georgia,serif;margin:0 0 10px}.product-price{font-size:1.6rem;font-weight:850;color:var(--gold2);margin:0 0 20px}#produtos{scroll-margin-top:100px}@media(max-width:700px){.product-grid{grid-template-columns:1fr}}
+.gallery-captioned{margin:0;min-width:0;background:var(--panel);border:1px solid var(--line)}.gallery-captioned .gallery-thumb{border:0}.gallery-captioned figcaption{padding:14px 16px;color:var(--gold2);font-weight:700}
+@media(min-width:621px){.nav{height:auto;min-height:76px;flex-wrap:wrap;gap:14px;padding:14px 0}.links{order:3;width:100%;flex-wrap:wrap;gap:12px 20px}}
+</style>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="assets/treinos.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Dojo Hamdar - início">
-      <span class="brand-mark">道</span><span>DOJO <b>HAMDAR</b><small>ARTES MARCIAIS</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#sobre">O DOJO</a><a href="#modalidades">MODALIDADES</a><a href="#valores">VALORES</a><a href="#contato" class="nav-cta">FALE CONOSCO</a>
-    </nav>
+  <a class="skip-link" href="#horarios">Ir para polos e horários</a>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Dojo Hamdar, início"><img class="crest" src="assets/associacao-paranaense-dojo-hamdar.jpg" alt="Brasão da Associação Paranaense Dojo Hamdar"><span>DOJO HAMDAR<small>TAEKWONDO · HAPKIDO</small></span></a>
+      <nav class="links" id="menu" aria-label="Navegação principal"><a href="#horarios">Polos e horários</a><a href="#onde-treinar">Locais</a><a href="#dojo">O Dojo</a><a href="#modalidades">Modalidades</a><a href="#mestres">Mestres</a><a href="instrutores-graduados.html">Galeria de Instrutores e graduados</a><a href="brasoes.html">Brasões das equipes Dojo Hamdar</a><a href="produtos.html">Produtos</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav>
+      <a class="nav-cta" href="#horarios">Meu treino <span aria-hidden="true">↗</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
+    </div>
   </header>
-
   <main>
     <section class="hero" id="inicio">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span></span> DISCIPLINA • RESPEITO • SUPERAÇÃO</p>
-        <h1>FORÇA NO CORPO.<br><em>HONRA NA MENTE.</em></h1>
-        <p class="hero-copy">Mais do que aprender uma arte marcial: desenvolva confiança, foco e respeito dentro e fora do tatame.</p>
-        <div class="hero-actions"><a class="btn btn-red" href="#contato">QUERO CONHECER <span>↗</span></a><a class="text-link" href="#modalidades">Conheça as modalidades <span>↓</span></a></div>
+      <div class="wrap hero-inner">
+        <div class="eyebrow">Rio Branco do Sul · Itaperuçu · Paraná</div>
+        <h1>Disciplina que fortalece.<br><span>Comunidade que transforma.</span></h1>
+        <p>Um espaço para aprender artes marciais, construir confiança e crescer junto — dentro e fora do tatame.</p>
+        <div class="actions"><a class="button" href="#horarios">Encontre seu treino <span aria-hidden="true">↗</span></a><a class="button secondary" href="#modalidades">Explore as modalidades</a><a class="button secondary" href="#galeria">Veja a galeria de fotos</a></div>
+        <div class="hero-note"><div><strong>Taekwondo</strong><span>Arte marcial olímpica</span></div><div><strong>Hapkido</strong><span>Defesa pessoal</span></div><div><strong>Desde a comunidade</strong><span>Projetos sociais e escolares</span></div></div>
       </div>
-      <div class="hero-stamp"><span>CAMINHO</span><strong>武道</strong><span>DO GUERREIRO</span></div>
-      <div class="hero-bottom"><span>01 / 03</span><span>TRADIÇÃO QUE FORMA CARÁTER</span><span>↓ ROLE PARA EXPLORAR</span></div>
+      <div class="seal"><div class="seal-inner"><img src="assets/dojo-hamdar-dragao-tigre.jpg" alt="Brasão Dojo Hamdar Taekwondo Team com dragão e tigre"></div></div>
     </section>
 
-    <section class="intro section" id="sobre">
-      <div class="section-kicker">01 — QUEM SOMOS</div>
-      <div class="intro-grid">
-        <div><h2>UM DOJO.<br><em>MUITAS CONQUISTAS.</em></h2></div>
-        <div class="intro-text"><p class="lead">A evolução começa quando você decide dar o primeiro passo.</p><p>O Dojo Hamdar é um espaço dedicado ao ensino das artes marciais e ao desenvolvimento pessoal. Aqui, cada treino é uma oportunidade de fortalecer o corpo, cultivar a disciplina e aprender a respeitar a si mesmo e aos outros.</p><a class="under-link" href="#contato">VENHA TREINAR COM A GENTE <span>↗</span></a></div>
+    <section class="finder-section" id="horarios" aria-labelledby="horarios-titulo">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Onde e quando treinar</div><h2 id="horarios-titulo">Encontre seu próximo treino.</h2><p>Escolha o polo, depois a modalidade. Veja os horários informados e fale com a equipe sobre a sua turma.</p></div>
+        <div class="finder-layout">
+          <div class="finder-panel">
+            <ol class="finder-steps" aria-label="Etapas para encontrar seu treino">
+              <li data-step="1" aria-current="step"><span class="step-number" aria-hidden="true">1</span>Polo</li>
+              <li data-step="2"><span class="step-number" aria-hidden="true">2</span>Modalidade</li>
+              <li data-step="3"><span class="step-number" aria-hidden="true">3</span>Seu treino</li>
+            </ol>
+            <form id="training-form">
+              <div id="venue-step">
+                <h3 id="venue-heading" tabindex="-1">Onde você quer treinar?</h3>
+                <p id="venue-intro">Comece pelo local onde você quer treinar.</p>
+                <label for="venue-select">Polo ou academia</label>
+                <select id="venue-select" name="polo" required=""><option value="">Escolha seu polo</option><optgroup label="Rio Branco do Sul"><option value="ct-rio-branco">Centro de Treinamento</option><option value="start">Start · gratuito</option><option value="maria-da-luz">Colégio Maria da Luz · gratuito</option><option value="manoel-borges">Colégio Manoel Borges · gratuito</option><option value="escola-jueli">Escola Jueli · gratuito</option><option value="madre">Madre · gratuito</option></optgroup><optgroup label="Itaperuçu"><option value="academia-itaperucu">Academia de Itaperuçu</option><option value="frei-barnabe">Frei Barnabé · gratuito</option><option value="monte-horebe">Monte Horebe · Prodhae · gratuito</option></optgroup></select>
+                <div class="finder-buttons"><button class="button" type="submit">Escolher modalidade →</button></div>
+              </div>
+              <div id="modality-step" hidden="">
+                <h3 id="modality-heading" tabindex="-1">Qual modalidade?</h3>
+                <div class="selected-venue"><strong id="selected-venue-name"></strong><span id="selected-venue-address"></span></div>
+                <label for="modality-select">Modalidade de interesse</label>
+                <select id="modality-select" name="modalidade"><option value="">Escolha a modalidade</option></select>
+                <p id="modality-hint" class="finder-hint"></p>
+                <div class="finder-buttons"><button class="button secondary" type="button" data-back-polo="">← Trocar polo</button><button class="button" type="submit">Ver meu treino →</button></div>
+              </div>
+              <div id="review-step" hidden="">
+                <h3 id="review-heading" tabindex="-1">Seu treino, em um só lugar.</h3>
+                <div class="selected-venue"><strong id="review-venue"></strong><span id="review-modality"></span></div>
+                <p>Confira os horários nos resultados e consulte a equipe para combinar sua participação.</p>
+                <div class="finder-buttons"><button class="button secondary" type="button" data-back-polo="">Trocar polo</button><button class="button secondary" type="button" id="change-modality">Trocar modalidade</button><button class="button secondary" type="button" id="reset-training">Limpar escolha</button></div>
+              </div>
+            </form>
+            <noscript><p>Para usar a escolha por etapas, ative o JavaScript no navegador. Os locais e o quadro de horários continuam disponíveis abaixo.</p></noscript>
+          </div>
+          <div class="finder-result" id="training-result" aria-label="Local e horários do treino">
+            <div class="eyebrow">Do tatame para a sua rotina</div><img class="result-crest" src="assets/dojo-hamdar-dragao-tigre.jpg" alt="" width="86" height="86"><h3>Seu próximo treino começa aqui.</h3><p>Escolha um polo e uma modalidade. Você verá os horários informados, o local e um contato direto com a equipe.</p><div class="status-note">Academias em duas cidades e <strong>sete polos com aulas gratuitas.</strong></div>
+          </div>
+        </div>
+        <p id="training-status" class="places-count" role="status" aria-live="polite" aria-atomic="true">Escolha um polo para começar.</p>
+        <details class="schedule-source"><summary>Ver quadro de Rio Branco do Sul</summary><div class="schedule-source-body"><table class="schedule-table"><caption>Centro de Treinamento · Rio Branco do Sul</caption><thead><tr><th scope="col">Turma</th><th scope="col">Dias</th><th scope="col">Horário</th></tr></thead><tbody><tr><td>Taekwondo feminino</td><td>Segunda, Quarta e Sexta</td><td>15:30 – 17:00</td></tr><tr><td>Turma geral · tarde</td><td>Segunda, Quarta e Sexta</td><td>15:30 – 17:00</td></tr><tr><td>Turma geral · noite</td><td>Segunda e Quarta</td><td>18:30 – 20:00</td></tr><tr><td>Turma geral · sábado</td><td>Sábado</td><td>16:00 – 17:30</td></tr><tr><td>Hapkido</td><td>Segunda, Quarta e Sexta</td><td>20:00 – 21:00</td></tr><tr><td>Treino de graduados</td><td>Sexta</td><td>18:30 – 20:00</td></tr><tr><td>Capoeira</td><td>Quinta</td><td>17:00 – 18:00</td></tr></tbody></table><p>Quadro enviado pela equipe. Confirme vagas e eventuais alterações antes da primeira aula.</p><a class="modality-pick" href="assets/quadro-horarios-academia.jpg" target="_blank" rel="noopener noreferrer">Abrir imagem do quadro enviado ↗</a></div></details>
+        <details class="schedule-source"><summary>Ver quadro de Itaperuçu</summary><div class="schedule-source-body"><table class="schedule-table"><caption>Academia de Itaperuçu · Avenida São Pedro, Centro</caption><thead><tr><th scope="col">Turma</th><th scope="col">Dias</th><th scope="col">Horário</th></tr></thead><tbody><tr><td>Taekwondo · turma da tarde</td><td>Terça e Quinta</td><td>16:30 – 17:30</td></tr><tr><td>Taekwondo · turma da noite</td><td>Terça e Quinta</td><td>18:00 – 19:00</td></tr><tr><td>Hapkido</td><td>Terça e Quinta</td><td>19:00 – 20:00</td></tr><tr><td>Treinos extras · modalidade a confirmar</td><td>Sábado</td><td>16:00 – 17:30</td></tr></tbody></table><p>Consulte a equipe para saber qual modalidade participa dos treinos extras de sábado.</p></div></details>
+        <details class="schedule-source"><summary>Ver polos gratuitos de Rio Branco do Sul</summary><div class="schedule-source-body"><table class="schedule-table"><caption>Polos gratuitos · Rio Branco do Sul</caption><thead><tr><th scope="col">Polo e turma</th><th scope="col">Dias</th><th scope="col">Horário</th></tr></thead><tbody><tr><td>Taekwondo · projeto escolar</td><td>Quinta</td><td>17:00 – 18:15</td></tr><tr><td>Polo Madre · modalidade a confirmar</td><td>Quinta</td><td>19:00 – 20:00</td></tr><tr><td>Taekwondo · Projeto Start</td><td>Sábado</td><td>08:00 – 10:00</td></tr><tr><td>Polo Maria da Luz · modalidade a confirmar</td><td>Quarta</td><td>17:30 – 18:30</td></tr><tr><td>Polo Jueli · manhã · modalidade a confirmar</td><td>Quarta</td><td>07:30 – 08:30</td></tr><tr><td>Polo Jueli · tarde · modalidade a confirmar</td><td>Quarta</td><td>16:00 – 17:00</td></tr></tbody></table></div></details>
+        <details class="schedule-source"><summary>Ver polos gratuitos de Itaperuçu</summary><div class="schedule-source-body"><table class="schedule-table"><caption>Polos gratuitos · Itaperuçu</caption><thead><tr><th scope="col">Polo e turma</th><th scope="col">Dias</th><th scope="col">Horário</th></tr></thead><tbody><tr><td>Polo Monte Horebe · Prodhae · modalidade a confirmar</td><td>Sexta</td><td>17:30 – 18:30</td></tr><tr><td>Polo Frei Barnabé · manhã</td><td>Quinta</td><td>07:30 – 08:30</td></tr><tr><td>Polo Frei Barnabé · tarde</td><td>Sexta</td><td>15:30 – 16:30</td></tr></tbody></table></div></details>
       </div>
     </section>
 
-    <section class="modalities section" id="modalidades">
-      <div class="section-kicker">02 — TREINAMENTO</div>
-      <div class="section-heading"><h2>ENCONTRE SEU<br><em>CAMINHO.</em></h2><p>Tradição, técnica e aprendizado contínuo em cada aula.</p></div>
-      <div class="cards">
-        <article class="mod-card taekwondo"><div class="card-no">01 / MODALIDADE</div><div class="card-symbol">跆</div><div><h3>TAEKWONDO</h3><p>Arte marcial coreana que combina técnicas de pernas e mãos, coordenação, agilidade e autocontrole.</p></div><a href="#contato" aria-label="Saiba mais sobre Taekwondo">↗</a></article>
-        <article class="mod-card hapkido"><div class="card-no">02 / MODALIDADE</div><div class="card-symbol">合</div><div><h3>HAPKIDO</h3><p>Uma prática que trabalha defesa pessoal, equilíbrio, concentração e domínio técnico.</p></div><a href="#contato" aria-label="Saiba mais sobre Hapkido">↗</a></article>
-        <article class="mod-card values-card"><div class="card-no">03 / FILOSOFIA</div><div class="card-symbol">心</div><div><h3>FORMAÇÃO</h3><p>Respeito, perseverança e responsabilidade como parte de cada etapa da jornada.</p></div><a href="#valores" aria-label="Conheça nossos valores">↗</a></article>
+    <section id="onde-treinar" aria-labelledby="locais-titulo">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Rio Branco do Sul · Itaperuçu</div><h2 id="locais-titulo">Um Dojo, muitos caminhos.</h2><p>Encontre uma academia ou um polo gratuito perto de você. Escolha o local para consultar modalidades e horários.</p></div>
+        <div class="places-filter" role="group" aria-label="Filtrar locais por cidade"><button type="button" data-city="all" aria-pressed="true">Todos os locais</button><button type="button" data-city="Rio Branco do Sul" aria-pressed="false">Rio Branco do Sul</button><button type="button" data-city="Itaperuçu" aria-pressed="false">Itaperuçu</button></div>
+        <p class="places-count" id="places-count" role="status" aria-live="polite">9 locais encontrados.</p>
+        <div class="training-grid"><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Rio Branco do Sul</span><h3>Centro de Treinamento</h3><p>Rua Padre Ribeiro, 135, Centro<br>Rio Branco do Sul – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="ct-rio-branco">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Padre%20Ribeiro%2C%20135%2C%20Centro%2C%20Rio%20Branco%20do%20Sul%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Itaperuçu"><span class="tag">Itaperuçu</span><h3>Academia de Itaperuçu</h3><p>Avenida São Pedro, Centro<br>Ao lado da Pizzaria Lacasa · Itaperuçu – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="academia-itaperucu">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pizzaria%20Lacasa%2C%20Avenida%20S%C3%A3o%20Pedro%2C%20Itaperu%C3%A7u%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Aulas gratuitas · Rio Branco do Sul</span><h3>Start</h3><p>Ginásio da Vila Velha<br>Rio Branco do Sul – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="start">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gin%C3%A1sio%20da%20Vila%20Velha%2C%20Rio%20Branco%20do%20Sul%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Aulas gratuitas · Rio Branco do Sul</span><h3>Colégio Maria da Luz</h3><p>Polo escolar · Rio Branco do Sul – PR<br>Confirme a entrada com a equipe.</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="maria-da-luz">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Col%C3%A9gio%20Maria%20da%20Luz%2C%20Rio%20Branco%20do%20Sul%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Aulas gratuitas · Rio Branco do Sul</span><h3>Colégio Manoel Borges</h3><p>Colégio Cívico Militar Manoel Borges de Macedo<br>Rio Branco do Sul – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="manoel-borges">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Col%C3%A9gio%20C%C3%ADvico%20Militar%20Manoel%20Borges%20de%20Macedo%2C%20Rio%20Branco%20do%20Sul%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Aulas gratuitas · Rio Branco do Sul</span><h3>Escola Jueli</h3><p>Polo escolar · Rio Branco do Sul – PR<br>Confirme a entrada com a equipe.</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="escola-jueli">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Escola%20Jueli%2C%20Rio%20Branco%20do%20Sul%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Rio Branco do Sul"><span class="tag">Aulas gratuitas · Rio Branco do Sul</span><h3>Madre</h3><p>Polo comunitário · Rio Branco do Sul – PR<br>Confirme o endereço com a equipe.</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="madre">Escolher este polo →</a><a class="map-link" href="https://wa.me/5541996526782?text=Ol%C3%A1%2C%20Prof.%20Johny%21%20Pode%20informar%20o%20endere%C3%A7o%20e%20a%20entrada%20do%20polo%20Madre%20em%20Rio%20Branco%20do%20Sul%3F" target="_blank" rel="noopener noreferrer">Consultar endereço ↗</a></div></article><article class="training-card" data-venue-city="Itaperuçu"><span class="tag">Aulas gratuitas · Itaperuçu</span><h3>Frei Barnabé</h3><p>Colégio Frei Barnabé Tenani<br>Itaperuçu – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="frei-barnabe">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Col%C3%A9gio%20Frei%20Barnab%C3%A9%20Tenani%2C%20Itaperu%C3%A7u%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article><article class="training-card" data-venue-city="Itaperuçu"><span class="tag">Aulas gratuitas · Itaperuçu</span><h3>Monte Horebe · Prodhae</h3><p>Polo Monte Horebe · Projeto Prodhae<br>Itaperuçu – PR</p><div class="location-actions"><a class="button" href="#horarios" data-pick-venue="monte-horebe">Escolher este polo →</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Col%C3%A9gio%20Monte%20Horebe%2C%20Itaperu%C3%A7u%2C%20Paran%C3%A1" target="_blank" rel="noopener noreferrer">Buscar no mapa ↗</a></div></article></div>
       </div>
     </section>
 
-    <section class="quote-band"><span class="quote-mark">“</span><p>O verdadeiro objetivo das artes marciais<br>é construir uma versão melhor de si mesmo.</p><span class="quote-caption">DISCIPLINA PARA A VIDA</span></section>
-
-    <section class="values section" id="valores">
-      <div class="section-kicker">03 — NOSSA ESSÊNCIA</div><h2>O QUE SE APRENDE<br><em>VAI ALÉM DO TATAME.</em></h2>
-      <div class="value-grid">
-        <div><b>01</b><h3>RESPEITO</h3><p>Valorizar colegas, professores e a própria jornada.</p></div>
-        <div><b>02</b><h3>DISCIPLINA</h3><p>Construir bons hábitos com constância e dedicação.</p></div>
-        <div><b>03</b><h3>SUPERAÇÃO</h3><p>Aprender com os desafios e evoluir no próprio ritmo.</p></div>
-        <div><b>04</b><h3>CONFIANÇA</h3><p>Desenvolver segurança, foco e autocontrole.</p></div>
+    <section id="dojo">
+      <div class="wrap intro-grid">
+        <div class="section-head">
+          <div class="eyebrow">Mais que uma equipe</div>
+          <h2>Um caminho de respeito, esforço e pertencimento.</h2>
+          <p>O Dojo Hamdar reúne alunos, famílias e instrutores em torno de uma ideia simples: cada pessoa pode evoluir com apoio, disciplina e oportunidade.</p>
+        </div>
+        <div class="intro-copy">
+          <p>As aulas unem fundamentos das artes marciais, preparo físico e valores que ajudam a levar o aprendizado para a escola, para casa e para a vida em comunidade.</p>
+          <div class="quote">“Buscar evolução todos os dias.”</div>
+          <p>Com atividades em Rio Branco do Sul e Itaperuçu, o Dojo também desenvolve ações em parceria com escolas e projetos locais.</p>
+        </div>
+      </div>
+      <div class="wrap values" aria-label="Valores do Dojo Hamdar">
+        <div class="value"><i>01</i><b>Respeito</b><span>Escuta, cuidado e consideração por todos.</span></div>
+        <div class="value"><i>02</i><b>Disciplina</b><span>Constância para aprender e avançar.</span></div>
+        <div class="value"><i>03</i><b>Coragem</b><span>Confiança para enfrentar novos desafios.</span></div>
+        <div class="value"><i>04</i><b>União</b><span>Uma equipe que cresce lado a lado.</span></div>
       </div>
     </section>
 
-    <section class="contact" id="contato">
-      <div class="contact-inner"><div class="section-kicker">04 — SEU PRIMEIRO PASSO</div><h2>VAMOS COMEÇAR<br><em>SUA JORNADA?</em></h2><p>Entre em contato para saber sobre horários, turmas e aulas.</p><a class="btn btn-light" href="https://wa.me/" target="_blank" rel="noopener">FALE CONOSCO PELO WHATSAPP ↗</a><small>Adicione aqui o número oficial do dojo no link do WhatsApp.</small></div>
-      <div class="contact-kanji">道</div>
+    <section class="dark-section" id="modalidades">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Treino com propósito</div><h2>Encontre seu caminho no tatame.</h2><p>Conheça as modalidades e fale com a equipe para saber quais turmas estão abertas e os horários disponíveis.</p></div>
+        <div class="cards">
+          <article class="card has-mark"><img class="card-mark" src="assets/taekwondo-dojo-hamdar.jpg" alt="Brasão Taekwondo Team Dojo Hamdar"><div><div class="num">01</div><h3>Taekwondo</h3><p>Técnica, agilidade e autocontrole em uma arte marcial que desafia o corpo e fortalece a mente.</p></div><div class="tag">Técnica · Respeito · Superação</div><a class="modality-pick" href="#horarios" data-pick-modality="taekwondo">Encontrar meu treino →</a></article>
+          <article class="card has-mark"><img class="card-mark" src="assets/hapkido-hamdar.jpg" alt="Brasão Dojo Hamdar Hapkido Team"><div><div class="num">02</div><h3>Hapkido</h3><p>Princípios de defesa pessoal, equilíbrio e atenção aplicados ao movimento.</p></div><div class="tag">Consciência · Equilíbrio · Defesa pessoal</div><a class="modality-pick" href="#horarios" data-pick-modality="hapkido">Encontrar meu treino →</a></article>
+          <article class="card has-mark"><img class="card-mark" src="assets/hwarang-kumdo-hamdar.jpg" alt="Brasão Dojo Hamdar Hwarang Kumdo"><div><div class="num">03</div><h3>Hwarang Kumdo</h3><p>Arte marcial coreana com prática de espada, técnica e disciplina.</p></div><div class="tag">Técnica · Foco · Tradição</div><a class="modality-pick" href="#horarios" data-pick-modality="hwarang-kumdo">Encontrar meu treino →</a></article>
+          <article class="card has-mark"><img class="card-mark" src="assets/karate-shotokan-hamdar.jpg" alt="Brasão Dojo Hamdar Karatê Shotokan"><div><div class="num">04</div><h3>Karatê Shotokan</h3><p>Fundamentos do Karatê com técnica, formas e princípios de autocontrole.</p></div><div class="tag">Técnica · Disciplina · Respeito</div><a class="modality-pick" href="#horarios" data-pick-modality="karate-shotokan">Encontrar meu treino →</a></article>
+          <article class="card"><div><div class="num">05</div><h3>Capoeira</h3><p>Movimento, ritmo e cultura brasileira em aulas que unem expressão corporal e convivência.</p></div><div class="tag">Movimento · Ritmo · Cultura</div><a class="modality-pick" href="#horarios" data-pick-modality="capoeira">Encontrar meu treino →</a></article>
+          <article class="card has-mark"><img class="card-mark" src="assets/projetos-sociais-associacao-paranaense.jpg" alt="Brasão da Associação Paranaense Dojo Hamdar"><div><div class="num">06</div><h3>Projetos sociais</h3><p>Atividades que aproximam o esporte de crianças e jovens em espaços escolares e comunitários.</p></div><div class="tag">Acesso · Comunidade · Formação</div><a class="modality-pick" href="#onde-treinar">Ver polos gratuitos →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="masters" id="mestres">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Liderança do Dojo</div><h2>Os mestres</h2><p>Conheça os mestres e as professoras da equipe Dojo Hamdar.</p></div>
+        <div class="master-grid">
+          <article class="master-card"><div class="master-photo"><img src="assets/grao-mestre-kang.jpg" alt="Grão-Mestre Kang usando dobok branco com gola preta"></div><div class="master-info"><span class="tag">Grão Mestre Hapkido - Taekwondo - Hwarang Kumdo</span><h3>Grão-Mestre Kang</h3></div></article>
+          <article class="master-card"><div class="master-photo"><img src="assets/grao-mestre-hamdar-atual.jpg" alt="Grão-Mestre Hamdar, sozinho, usando dobok branco com gola preta"></div><div class="master-info"><span class="tag">Taekwondo · Hapkido · Hwarang Kumdo · Karatê Shotokan</span><h3>Grão-Mestre Hamdar</h3></div></article>
+          <article class="master-card"><div class="master-photo"><img src="assets/mestre-johny-hamdar.png" alt="Mestre Johny Hamdar, sozinho, usando uniforme preto de artes marciais"></div><div class="master-info"><span class="tag">Taekwondo · Hapkido · Hwarang Kumdo · Karatê Shotokan</span><h3>Mestre Johny Mohamed Hamdar</h3></div></article>
+        <article class="master-card"><div class="master-photo"><img src="assets/professora-hana-hamdar.jpg" alt="Professora Hana Hamdar" loading="lazy" decoding="async"></div><div class="master-info"><span class="tag">Professora de Taekwondo - Karatê - Hwarang Kumdo - Karatê Shotokan</span><h3>Hana Hamdar</h3></div></article>
+<article class="master-card"><div class="master-photo"><img src="assets/professora-hanan-hamdar.jpg" alt="Professora Hanan Hamdar" loading="lazy" decoding="async"></div><div class="master-info"><span class="tag">Professora de Taekwondo - Hapkido - Karatê Shotokan<br>Mestra de Hwarang Kumdo</span><h3>Hanan Hamdar</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="wrap impact">
+        <div class="impact-panel"><div class="eyebrow">Conquista coletiva</div><div class="impact-number">13</div><h3>atletas convocados para a Seleção Paranaense</h3><p>Uma conquista construída com treino, apoio das famílias e dedicação da equipe Dojo Hamdar.</p></div>
+        <div class="impact-copy"><div class="eyebrow">Do tatame para o mundo</div><h2>O esporte abre caminhos e fortalece a comunidade.</h2><p>O Dojo Hamdar participa de projetos em escolas e iniciativas locais para levar o Taekwondo a mais crianças e jovens. A equipe também prepara atletas para representar o Paraná em competições nacionais.</p><p>Em 2026, atletas do Dojo foram convocados para integrar a Seleção Paranaense na Copa do Brasil de Taekwondo.</p><div class="places"><span class="place">Rio Branco do Sul</span><span class="place">Itaperuçu</span><span class="place">Projetos escolares</span></div></div>
+      </div>
+      <div class="wrap athlete-gallery">
+        <div class="athlete-gallery-head"><div class="eyebrow">Nossos atletas</div><h3>Convocados para a Seleção Paranaense</h3><p>Veja os cards dos atletas do Dojo Hamdar. Toque em uma imagem para ampliá-la.</p></div>
+        <div class="athlete-grid">
+          <figure class="athlete-card"><a href="assets/atletas/joao-matoso.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/joao-matoso.jpg" alt="Card do atleta João Matoso, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>João Matoso</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/angelo-gabriel.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/angelo-gabriel.jpg" alt="Card do atleta Angelo Gabriel, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Angelo Gabriel</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/maria-monteiro-vespa.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/maria-monteiro-vespa.jpg" alt="Card da atleta Maria Monteiro, conhecida como Vespa" loading="lazy" decoding="async"></a><figcaption>Maria Monteiro “Vespa”</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/aninha-novak.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/aninha-novak.jpg" alt="Card da atleta Aninha Novak, convocada para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Aninha Novak</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/vitor-tigrinho.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/vitor-tigrinho.jpg" alt="Card do atleta Vitor, conhecido como Tigrinho" loading="lazy" decoding="async"></a><figcaption>Vitor “Tigrinho”</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/william-lopes-hulk.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/william-lopes-hulk.jpg" alt="Card do atleta William Lopes, conhecido como Hulk" loading="lazy" decoding="async"></a><figcaption>William Lopes “Hulk”</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/rian-barbosa.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/rian-barbosa.jpg" alt="Card do atleta Rian Barbosa, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Rian Barbosa</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/marcodashi.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/marcodashi.jpg" alt="Card do atleta Marcodashi, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Marcodashi</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/batman.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/batman.jpg" alt="Card do atleta Batman, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Batman</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/samael-medrano.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/samael-medrano.jpg" alt="Card do atleta Samael Medrano, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Samael Medrano</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/joaninha.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/joaninha.jpg" alt="Card da atleta Joaninha, convocada para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Joaninha</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/lucas-levy-boutin.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/lucas-levy-boutin.jpg" alt="Card do atleta Lucas Levy, conhecido como Boutin" loading="lazy" decoding="async"></a><figcaption>Lucas Levy “Boutin”</figcaption></figure>
+          <figure class="athlete-card"><a href="assets/atletas/walter-marinho.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/atletas/walter-marinho.jpg" alt="Card do atleta Walter Marinho, convocado para a Copa do Brasil" loading="lazy" decoding="async"></a><figcaption>Walter Marinho</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="gallery-section" id="galeria">
+      <div class="wrap">
+        <div class="gallery-head"><div class="eyebrow">Registros do Dojo</div><h2>Galeria de fotos</h2><p>Veja alguns momentos e imagens da equipe Dojo Hamdar. Toque em uma foto para ampliar.</p></div>
+        <div class="gallery-grid" aria-label="Fotos do Dojo Hamdar">
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-01.jpg" data-alt="Registro 1 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-01.jpg" alt="Registro 1 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-02.jpg" data-alt="Registro 2 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-02.jpg" alt="Registro 2 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-03.jpg" data-alt="Registro 3 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-03.jpg" alt="Registro 3 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-04.jpg" data-alt="Registro 4 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-04.jpg" alt="Registro 4 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-05.jpg" data-alt="Registro 5 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-05.jpg" alt="Registro 5 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-06.jpg" data-alt="Registro 6 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-06.jpg" alt="Registro 6 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-07.jpg" data-alt="Registro 7 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-07.jpg" alt="Registro 7 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-08.jpg" data-alt="Registro 8 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-08.jpg" alt="Registro 8 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-09.jpg" data-alt="Registro 9 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-09.jpg" alt="Registro 9 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-outubro-13-10.jpg" data-alt="Registro 10 da equipe Dojo Hamdar em eventos e conquistas"><img src="assets/galeria/equipe-outubro-13-10.jpg" alt="Registro 10 da equipe Dojo Hamdar em eventos e conquistas" loading="lazy" decoding="async"></button>
+
+<figure class="gallery-captioned"><button class="gallery-thumb" type="button" data-full="assets/galeria/mestre-hamdar-start.jpg" data-alt="Mestre Hamdar em treino no Projeto Start"><img src="assets/galeria/mestre-hamdar-start.jpg" alt="Mestre Hamdar em treino no Projeto Start" loading="lazy" decoding="async"></button><figcaption>Mestre Hamdar em treino no Projeto Start</figcaption></figure>
+<figure class="gallery-captioned"><button class="gallery-thumb" type="button" data-full="assets/galeria/hamdar-donos-da-bola.jpg" data-alt="Mestre Hamdar, Mestre Johny e Prof. Hanan Hamdar no Programa Donos da Bola na emissora Band Paraná"><img src="assets/galeria/hamdar-donos-da-bola.jpg" alt="Mestre Hamdar, Mestre Johny e Prof. Hanan Hamdar no Programa Donos da Bola na emissora Band Paraná" loading="lazy" decoding="async"></button><figcaption>Mestre Hamdar, Mestre Johny e Prof. Hanan Hamdar no Programa Donos da Bola na emissora Band Paraná</figcaption></figure>
+
+<figure class="gallery-captioned"><button class="gallery-thumb" type="button" data-full="assets/galeria/irmaos-hamdar.jpg" data-alt="irmãos Hamdar Black belt's"><img src="assets/galeria/irmaos-hamdar.jpg" alt="irmãos Hamdar Black belt's" loading="lazy" decoding="async"></button><figcaption>irmãos Hamdar Black belt's</figcaption></figure>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/treino-salto.jpg" data-alt="Treino de artes marciais no Dojo Hamdar"><img src="assets/galeria/treino-salto.jpg" alt="Treino de artes marciais no Dojo Hamdar" loading="lazy" decoding="async"></button>
+<button class="gallery-thumb" type="button" data-full="assets/galeria/equipe-trofeus.jpg" data-alt="Equipe Dojo Hamdar com medalhas e troféus"><img src="assets/galeria/equipe-trofeus.jpg" alt="Equipe Dojo Hamdar com medalhas e troféus" loading="lazy" decoding="async"></button>
+
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-01.jpg" data-alt="Foto 1 da galeria Dojo Hamdar"><img src="assets/galeria/foto-01.jpg" alt="Foto 1 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-02.jpg" data-alt="Foto 2 da galeria Dojo Hamdar"><img src="assets/galeria/foto-02.jpg" alt="Foto 2 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-03.jpg" data-alt="Foto 3 da galeria Dojo Hamdar"><img src="assets/galeria/foto-03.jpg" alt="Foto 3 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-04.jpg" data-alt="Foto 4 da galeria Dojo Hamdar"><img src="assets/galeria/foto-04.jpg" alt="Foto 4 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-05.jpg" data-alt="Foto 5 da galeria Dojo Hamdar"><img src="assets/galeria/foto-05.jpg" alt="Foto 5 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-06.jpg" data-alt="Foto 6 da galeria Dojo Hamdar"><img src="assets/galeria/foto-06.jpg" alt="Foto 6 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-07.jpg" data-alt="Foto 7 da galeria Dojo Hamdar"><img src="assets/galeria/foto-07.jpg" alt="Foto 7 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-08.jpg" data-alt="Foto 8 da galeria Dojo Hamdar"><img src="assets/galeria/foto-08.jpg" alt="Foto 8 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-09.jpg" data-alt="Foto 9 da galeria Dojo Hamdar"><img src="assets/galeria/foto-09.jpg" alt="Foto 9 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-10.jpg" data-alt="Foto 10 da galeria Dojo Hamdar"><img src="assets/galeria/foto-10.jpg" alt="Foto 10 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-11.jpg" data-alt="Foto 11 da galeria Dojo Hamdar"><img src="assets/galeria/foto-11.jpg" alt="Foto 11 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-12.jpg" data-alt="Foto 12 da galeria Dojo Hamdar"><img src="assets/galeria/foto-12.jpg" alt="Foto 12 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-13.jpg" data-alt="Foto 13 da galeria Dojo Hamdar"><img src="assets/galeria/foto-13.jpg" alt="Foto 13 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-14.jpg" data-alt="Foto 14 da galeria Dojo Hamdar"><img src="assets/galeria/foto-14.jpg" alt="Foto 14 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-15.jpg" data-alt="Foto 15 da galeria Dojo Hamdar"><img src="assets/galeria/foto-15.jpg" alt="Foto 15 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-16.jpg" data-alt="Foto 16 da galeria Dojo Hamdar"><img src="assets/galeria/foto-16.jpg" alt="Foto 16 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-17.jpg" data-alt="Foto 17 da galeria Dojo Hamdar"><img src="assets/galeria/foto-17.jpg" alt="Foto 17 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-18.jpg" data-alt="Foto 18 da galeria Dojo Hamdar"><img src="assets/galeria/foto-18.jpg" alt="Foto 18 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+          <button class="gallery-thumb" type="button" data-full="assets/galeria/foto-19.jpg" data-alt="Foto 19 da galeria Dojo Hamdar"><img src="assets/galeria/foto-19.jpg" alt="Foto 19 da galeria Dojo Hamdar" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+    <dialog class="gallery-viewer" aria-label="Visualização ampliada da foto">
+      <button class="gallery-close" type="button" aria-label="Fechar foto">Fechar ✕</button>
+      <img alt="">
+    </dialog>
+
+    <section class="student-registration" id="cadastro-aluno">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Pré-cadastro</div>
+          <h2>Quero ser aluno do Dojo Hamdar.</h2>
+          <p>Preencha os dados abaixo. A equipe entrará em contato para confirmar turma, horários e próximos passos.</p>
+        </div>
+        <form class="student-form" id="student-form">
+          <div class="student-form-grid">
+            <label>Nome do aluno<input type="text" name="name" required maxlength="120" autocomplete="name"></label>
+            <label>Data de nascimento<input type="date" name="birthDate" required></label>
+            <label>Telefone / WhatsApp<input type="tel" name="phone" required maxlength="30" autocomplete="tel" placeholder="(41) 99999-9999"></label>
+            <label>E-mail<input type="email" name="email" maxlength="180" autocomplete="email"></label>
+            <label>Responsável, se menor de idade<input type="text" name="guardian" maxlength="120"></label>
+            <label>Modalidade
+              <select name="modality" required>
+                <option value="">Escolha uma modalidade</option>
+                <option value="taekwondo">Taekwondo</option>
+                <option value="hapkido">Hapkido</option>
+                <option value="capoeira">Capoeira</option>
+                <option value="hwarang-kumdo">Hwarang Kumdo</option>
+                <option value="karate-shotokan">Karatê Shotokan</option>
+              </select>
+            </label>
+            <label>Polo ou academia
+              <select name="venue" required>
+                <option value="">Escolha um polo</option>
+                <option value="ct-rio-branco">Centro de Treinamento</option>
+                <option value="academia-itaperucu">Academia de Itaperuçu</option>
+                <option value="start">Start · gratuito</option>
+                <option value="maria-da-luz">Colégio Maria da Luz · gratuito</option>
+                <option value="manoel-borges">Colégio Manoel Borges · gratuito</option>
+                <option value="escola-jueli">Escola Jueli · gratuito</option>
+                <option value="madre">Madre · gratuito</option>
+                <option value="frei-barnabe">Frei Barnabé · gratuito</option>
+                <option value="monte-horebe">Monte Horebe · Prodhae · gratuito</option>
+              </select>
+            </label>
+            <label>Observações<textarea name="notes" rows="4" maxlength="1000" placeholder="Experiência anterior, necessidades ou dúvidas"></textarea></label>
+          </div>
+          <label class="student-consent"><input type="checkbox" name="consent" required> Autorizo o uso destes dados para contato da equipe Dojo Hamdar sobre minha inscrição.</label>
+          <div class="student-form-actions">
+            <button class="button" type="submit">Enviar pré-cadastro →</button>
+            <p id="student-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div class="wrap cta-row"><div><div class="eyebrow">Seu próximo passo começa aqui</div><h2>Vamos conversar sobre seu treino?</h2><p>Fale com o Prof. Johny para confirmar vagas, escolher a turma e participar dos projetos do Dojo Hamdar.<span class="contact-number">WhatsApp: (41) 99652-6782</span></p></div><div class="cta-actions"><a class="button" target="_blank" rel="noopener noreferrer" href="https://wa.me/5541996526782?text=Ol%C3%A1%2C%20Prof.%20Johny%21%20Quero%20conhecer%20as%20aulas%20do%20Dojo%20Hamdar.%20Pode%20me%20orientar%20sobre%20polos%2C%20modalidades%2C%20hor%C3%A1rios%20e%20vagas%3F">Chamar no WhatsApp <span aria-hidden="true">↗</span></a><a class="button secondary" href="#inicio">Voltar ao início ↑</a></div></div>
     </section>
   </main>
+  <footer><div class="wrap foot"><div><strong>DOJO HAMDAR</strong><br>Taekwondo · Hapkido · Projetos sociais</div><div>Rio Branco do Sul e Itaperuçu · Paraná</div><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+  <script type="application/json" id="training-data">{"whatsapp":"5541996526782","academyVenueIds":["ct-rio-branco"],"modalities":[{"id":"todas","name":"Todas as atividades"},{"id":"taekwondo","name":"Taekwondo"},{"id":"hapkido","name":"Hapkido"},{"id":"capoeira","name":"Capoeira"},{"id":"hwarang-kumdo","name":"Hwarang Kumdo"},{"id":"karate-shotokan","name":"Karatê Shotokan"}],"venues":[{"id":"ct-rio-branco","name":"Centro de Treinamento","city":"Rio Branco do Sul","free":false,"address":"Rua Padre Ribeiro, 135, Centro","reference":"Rio Branco do Sul – PR","mapQuery":"Rua Padre Ribeiro, 135, Centro, Rio Branco do Sul, Paraná"},{"id":"academia-itaperucu","name":"Academia de Itaperuçu","city":"Itaperuçu","free":false,"address":"Avenida São Pedro, Centro","reference":"Ao lado da Pizzaria Lacasa · Itaperuçu – PR","mapQuery":"Pizzaria Lacasa, Avenida São Pedro, Itaperuçu, Paraná"},{"id":"start","name":"Start","city":"Rio Branco do Sul","free":true,"address":"Ginásio da Vila Velha","reference":"Rio Branco do Sul – PR","mapQuery":"Ginásio da Vila Velha, Rio Branco do Sul, Paraná"},{"id":"maria-da-luz","name":"Colégio Maria da Luz","city":"Rio Branco do Sul","free":true,"address":"Polo escolar · Rio Branco do Sul – PR","reference":"Confirme a entrada com a equipe.","mapQuery":"Colégio Maria da Luz, Rio Branco do Sul, Paraná"},{"id":"manoel-borges","name":"Colégio Manoel Borges","city":"Rio Branco do Sul","free":true,"address":"Colégio Cívico Militar Manoel Borges de Macedo","reference":"Rio Branco do Sul – PR","mapQuery":"Colégio Cívico Militar Manoel Borges de Macedo, Rio Branco do Sul, Paraná"},{"id":"escola-jueli","name":"Escola Jueli","city":"Rio Branco do Sul","free":true,"address":"Polo escolar · Rio Branco do Sul – PR","reference":"Confirme a entrada com a equipe.","mapQuery":"Escola Jueli, Rio Branco do Sul, Paraná"},{"id":"madre","name":"Madre","city":"Rio Branco do Sul","free":true,"address":"Polo comunitário · Rio Branco do Sul – PR","reference":"Confirme o endereço com a equipe.","mapQuery":null},{"id":"frei-barnabe","name":"Frei Barnabé","city":"Itaperuçu","free":true,"address":"Colégio Frei Barnabé Tenani","reference":"Itaperuçu – PR","mapQuery":"Colégio Frei Barnabé Tenani, Itaperuçu, Paraná"},{"id":"monte-horebe","name":"Monte Horebe · Prodhae","city":"Itaperuçu","free":true,"address":"Polo Monte Horebe · Projeto Prodhae","reference":"Itaperuçu – PR","mapQuery":"Colégio Monte Horebe, Itaperuçu, Paraná"}],"academyClasses":[{"id":"tkd-feminino","modality":"taekwondo","audience":"Taekwondo feminino","days":[1,3,5],"start":"15:30","end":"17:00"},{"id":"tkd-geral-tarde","modality":"taekwondo","audience":"Turma geral · tarde","days":[1,3,5],"start":"15:30","end":"17:00"},{"id":"tkd-geral-noite","modality":"taekwondo","audience":"Turma geral · noite","days":[1,3],"start":"18:30","end":"20:00"},{"id":"tkd-sabado","modality":"taekwondo","audience":"Turma geral · sábado","days":[6],"start":"16:00","end":"17:30"},{"id":"hapkido","modality":"hapkido","audience":"Hapkido","days":[1,3,5],"start":"20:00","end":"21:00"},{"id":"tkd-graduados","modality":"taekwondo","audience":"Treino de graduados","days":[5],"start":"18:30","end":"20:00"},{"id":"capoeira","modality":"capoeira","audience":"Capoeira","days":[4],"start":"17:00","end":"18:00"}],"poloClasses":[{"id":"tkd-manoel-borges","venueId":"manoel-borges","modality":"taekwondo","audience":"Taekwondo · projeto escolar","days":[4],"start":"17:00","end":"18:15"},{"id":"itaperucu-tkd-tarde","venueId":"academia-itaperucu","modality":"taekwondo","audience":"Taekwondo · turma da tarde","days":[2,4],"start":"16:30","end":"17:30"},{"id":"itaperucu-tkd-noite","venueId":"academia-itaperucu","modality":"taekwondo","audience":"Taekwondo · turma da noite","days":[2,4],"start":"18:00","end":"19:00"},{"id":"itaperucu-hapkido","venueId":"academia-itaperucu","modality":"hapkido","audience":"Hapkido","days":[2,4],"start":"19:00","end":"20:00"},{"id":"itaperucu-extra","venueId":"academia-itaperucu","modality":null,"audience":"Treinos extras · modalidade a confirmar","days":[6],"start":"16:00","end":"17:30"},{"id":"madre","venueId":"madre","audience":"Polo Madre","modality":null,"days":[4],"start":"19:00","end":"20:00"},{"id":"start","venueId":"start","audience":"Taekwondo · Projeto Start","modality":"taekwondo","days":[6],"start":"08:00","end":"10:00"},{"id":"maria","venueId":"maria-da-luz","audience":"Polo Maria da Luz","modality":null,"days":[3],"start":"17:30","end":"18:30"},{"id":"jueli-manha","venueId":"escola-jueli","audience":"Polo Jueli · manhã","modality":null,"days":[3],"start":"07:30","end":"08:30"},{"id":"jueli-tarde","venueId":"escola-jueli","audience":"Polo Jueli · tarde","modality":null,"days":[3],"start":"16:00","end":"17:00"},{"id":"prodhae","venueId":"monte-horebe","audience":"Polo Monte Horebe · Prodhae","modality":null,"days":[5],"start":"17:30","end":"18:30"},{"id":"frei-manha","venueId":"frei-barnabe","audience":"Polo Frei Barnabé · manhã","modality":"taekwondo","days":[4],"start":"07:30","end":"08:30"},{"id":"frei-tarde","venueId":"frei-barnabe","audience":"Polo Frei Barnabé · tarde","modality":"taekwondo","days":[5],"start":"15:30","end":"16:30"}],"sources":{"academy":"Quadro Novos horários da academia enviado em 09/10/2026 (1000309082.jpg); associado ao CT de Rio Branco do Sul na versão 13 do site em 12/10/2026","polo":"Projeto Colégio Cívico Militar Manoel Borges: quinta-feira, 17:00–18:15, informado em setembro de 2026","whatsapp":"Informações: Prof. Johny, (41) 99652-6782, no cartaz da 4ª Copa enviado em 09/10/2026","itaperucu":"Quadro da Academia de Itaperuçu na versão 13 do site em 12/10/2026; sábado informado como Treinos extras, sem modalidade especificada","freePoles":"Quadros dos polos gratuitos na versão 14 do site, 12/10/2026. Modalidades sem indicação no registro preservadas como não especificadas; Taekwondo no Frei Barnabé consta do projeto escolar informado anteriormente."}}</script>
+  <script src="assets/treinos.js" defer=""></script>
+  <script type="module" src="assets/firebase.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63620cf59d574fb',t:'MTc5NjE3MDQzMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63620cf59d574fb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
 
-  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">道</span><span>DOJO <b>HAMDAR</b><small>ARTES MARCIAIS</small></span></a><span>DISCIPLINA • RESPEITO • SUPERAÇÃO</span><span>© <span id="year"></span> DOJO HAMDAR</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+</body></html>
